@@ -72,6 +72,11 @@ Navigate to the "Deleted Files" section in Autopsy and examine or recover the de
 
 ## OUTPUT:
 Recovered Deleted File List and Details
+<img width="1677" height="998" alt="image" src="https://github.com/user-attachments/assets/3b9fb79f-2cef-4686-b456-9925bf0763cb" />
+
+<img width="1221" height="708" alt="image" src="https://github.com/user-attachments/assets/2b417c52-5f83-469e-8e4f-680815b561e6" />
+
+<img width="1677" height="998" alt="image" src="https://github.com/user-attachments/assets/f3c6aeb3-4eae-401c-b209-0c890857ab15" />
 
 ## RESULT:
 Deleted files were successfully retrieved and analyzed using Autopsy.
